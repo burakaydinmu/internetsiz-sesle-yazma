@@ -1,0 +1,6 @@
+# torch ayrıca kurulur (işlemci sürümü): pip install torch --index-url https://download.pytorch.org/whl/cpu
+openai-whisper
+numpy
+sounddevice
+soundfile
+customtkinter
